@@ -1,16 +1,44 @@
-## Hi there 👋
+# Olá, bem-vindo(a) ao meu perfil!
 
-<!--
-**emilystampini/emilystampini** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
+  <img src="https://shields.io" alt="Status">
+</div>
 
-Here are some ideas to get you started:
+### Sobre Mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Meu nome é **Emily Stampini**. Estou no terceiro ano do ensino médio e cursando o último ano do ensino técnico de **Desenvolvimento de Sistemas** no colégio Celso Gama. 
+
+Sou uma profissional em formação altamente empenhada em aprender, organizada e comunicativa. Tenho inglês intermediário e busco oportunidades de estágio ou posições de entrada para evoluir como desenvolvedora.
+
+---
+
+### Tecnologias e Ferramentas
+
+#### Linguagens e Tecnologias
+* Python
+* HTML5
+* CSS3
+
+#### Ferramentas e Plataformas
+* Git e GitHub
+* VS Code
+* Google Colab
+
+---
+
+### Estatísticas do GitHub
+
+<div align="center">
+  <img height="180em" src="https://vercel.app"/>
+  <img height="180em" src="https://vercel.app"/>
+</div>
+
+---
+
+### Conecte-se Comigo
+
+<div align="left">
+  <a href="emystampini@gmail.com" target="_blank">
+    <img src="https://shields.io" alt="Gmail">
+  </a>
+</div>
